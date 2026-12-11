@@ -218,3 +218,10 @@ differs is around it: firewall rules (GCP VPC firewall), a static external IP
 and DNS name, who handles HTTPS (Caddy on the VM, or a GCP HTTPS load
 balancer), and disk for data. The scripts detect a GCE VM and print the
 matching `gcloud` firewall commands.
+
+## License
+
+These scripts are dedicated to the public domain under
+[CC0 1.0 Universal](LICENSE): you may copy, change and use them for any
+purpose, without asking. They come with no warranty. ERDDAP™ itself, Tomcat,
+Java and Docker have their own licenses.
